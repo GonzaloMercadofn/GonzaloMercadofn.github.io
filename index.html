@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gonzalo Mercado Leguizamon Portfolio</title>
+
+    <!-- box design  -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- home section design  -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Welcome!</h3>
+            <h1>I'm Gonzalo Mercado</h1>
+            <h3>And I'm a <span class="multiple-text"></span></h3>
+            <p>
+I am a Systems Engineering student with a strong interest in software development,
+functional analysis, and junior-level 3D renders development. I enjoy building clean,
+functional, and visually appealing projects while continuously learning new
+technologies and improving my skills.
+</p>
+
+
+            <div class="social-media">
+                <a href="https://www.instagram.com/gonzaamercado_/" target="_blank"><i class='bx bxl-instagram-alt' ></i></a>
+                <a href="https://www.linkedin.com/in/gonzalo-mercado-leguizam%C3%B3n-115a512b8/" target="_blank"><i class='bx bxl-linkedin' ></i></a>
+            </div>
+            <a href="cv/cvgonzalo.pdf" download class="btn">
+                Download CV
+            </a>
+        </div>
+
+
+        <div class="home-img">
+            <img src="images/foto1portafolio.jpg" alt="">
+        </div>
+    </section>
+
+    <!--about section design-->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/pinteresfoto2.jpg" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>System Enginering Student</h3>
+            <p>
+I am Gonzalo, a student with a strong interest in technology and software
+development. I enjoy learning new tools, solving problems, and building functional
+projects that help me grow professionally.
+</p>
+                 <a href="about.html" class="btn"> Read More</a>
+        </div>
+    </section>
+
+    <!--services section design-->
+    <section class="services" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+
+
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt' ></i>
+                <h3>Web Development</h3>
+                <p>Development of responsive and functional websites using HTML, CSS, and
+        JavaScript. Focused on clean structure, usability, and continuous learning
+        through real and academic projects.</p>
+                    <a href="web-development.html" class="btn">Read More</a>
+            </div>
+
+        <div class="services-box">
+                <i class='bx  bx-palette'></i> 
+                <h3>Renders Development</h3>
+                <p>Professionally 3D renders development, focused on basic modeling, visualization,
+        and improving the visual presentation of digital projects using rendering tools.</p>
+                    <a href="renders-development.html" class="btn">Read More</a>
+            </div>
+
+
+        <div class="services-box">
+                <i class='bx bxs-briefcase-alt-2' ></i>
+                <h3>IT Maintences</h3>
+                <p>Basic IT maintenance services including hardware and software support,
+        system installation, troubleshooting, and technical assistance for computers
+        and related devices.</p>
+                    <a href="it-maintenance.html" class="btn">Read More</a>
+            </div>    
+
+        </div>
+
+    </section>
+
+    <!--portfolio section design-->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="images/0_ZBRPKqGXf-aQr-vz.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolores, dolorem?</p>
+                    <a href="#"><i class='bx bx-link-external' ></i></a>
+                </div>
+            </div>
+        <div class="portfolio-box">
+                <img src="images/Gemini_Generated_Image_6og9mg6og9mg6og9.png" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolores, dolorem?</p>
+                    <a href="#"><i class='bx bx-link-external' ></i></a>
+                </div>
+            </div>    
+            <div class="portfolio-box">
+                <img src="images/CARPINTERIA.png" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolores, dolorem?</p>
+                    <a href="#"><i class='bx bx-link-external' ></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- contact section design -->
+<section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me!</span></h2>
+
+    <form action="https://formsubmit.co/gonzalomercadoleguizamon@gmail.com" method="POST">
+
+        <!-- CONFIGURACIÓN -->
+        <input type="hidden" name="_subject" value="New message from Portfolio">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://gonzalomercadofn.github.io/portfolio/#home">
+        <input type="hidden" name="_template" value="table">
+
+        <!-- ANTI-SPAM -->
+        <input type="text" name="_honey" style="display:none">
+
+        <!-- INPUTS -->
+        <div class="input-box">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="E-mail Address" required>
+        </div>
+
+        <div class="input-box">
+            <input type="number" name="phone" placeholder="Mobile Number">
+            <input type="text" name="subject" placeholder="E-mail Subject">
+        </div>
+
+        <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+
+        <input type="submit" value="Send Message" class="btn">
+    </form>
+</section>
+
+
+    <!--footer design-->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Gonzalo Mercado | All Rights Reserved. </p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i> </a>
+
+        </div>
+    </footer>
+
+
+    <!-- scroll reveal js  -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--typed js-->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12 "></script>
+
+    <!-- javascript custom  -->
+     <script src="js/script.js"></script>
+   
+</body>
+</html>
